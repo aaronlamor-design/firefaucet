@@ -1,1 +1,1 @@
-visit https://github.com/aaronlamor-design/firefaucet/wiki
+[IMPORTANT!! DO NOT SKIP READING](https://github.com/aaronlamor-design/firefaucet/wiki)
